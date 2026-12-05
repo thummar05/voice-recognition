@@ -1,0 +1,10 @@
+speechbrain
+torchaudio
+sounddevice
+soundfile
+numpy
+fastapi
+uvicorn
+python-multipart
+streamlit
+requests
