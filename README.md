@@ -38,7 +38,8 @@ voicerecognitiontask/
 
 1. **Clone or navigate to the project directory:**
    ```bash
-   cd /Users/rajthummar/Desktop/voicerecognitiontask
+   git clone https://github.com/thummar05/voice-recognition.git
+   cd voice-recognition
    ```
 
 2. **Create a virtual environment (recommended):**
